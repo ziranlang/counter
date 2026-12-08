@@ -1,0 +1,102 @@
+{
+  "commit": "388c9a7733a838933c1d5aa8fe1f32238f271bc7",
+  "dependencies": {
+    "ziran/math": {
+      "commit": "c6c119d886c78586514743b47b37964dfdb14a42",
+      "source": "sibling:math"
+    }
+  },
+  "dirty": false,
+  "entries": {
+    "counter": {
+      "api": {
+        "entry": -1,
+        "functions": 20,
+        "modules": [
+          {
+            "exports": [
+              {
+                "name": "half",
+                "type": "(arg0: number) => number"
+              },
+              {
+                "name": "lerp",
+                "type": "(arg0: number, arg1: number, arg2: number) => number"
+              },
+              {
+                "name": "div_ceil",
+                "type": "(arg0: number, arg1: number) => number"
+              },
+              {
+                "name": "isqrt",
+                "type": "(arg0: number) => number"
+              },
+              {
+                "name": "lcm",
+                "type": "(arg0: number, arg1: number) => number"
+              },
+              {
+                "name": "gcd",
+                "type": "(arg0: number, arg1: number) => number"
+              },
+              {
+                "name": "pow",
+                "type": "(arg0: number, arg1: number) => number"
+              },
+              {
+                "name": "clamp",
+                "type": "(arg0: number, arg1: number, arg2: number) => number"
+              },
+              {
+                "name": "max",
+                "type": "(arg0: number, arg1: number) => number"
+              },
+              {
+                "name": "min",
+                "type": "(arg0: number, arg1: number) => number"
+              },
+              {
+                "name": "sign",
+                "type": "(arg0: number) => number"
+              },
+              {
+                "name": "abs",
+                "type": "(arg0: number) => number"
+              },
+              {
+                "name": "twice",
+                "type": "(arg0: number) => number"
+              }
+            ],
+            "id": "../math/math.ts"
+          },
+          {
+            "exports": [
+              {
+                "name": "Counter",
+                "type": "(arg0: { \"start\"?: number; \"label\": string; \"id\": string; }) => import(\"ziran\").Element"
+              }
+            ],
+            "id": "counter.tsx"
+          }
+        ],
+        "services": [],
+        "view": -1
+      },
+      "file": "counter.zx",
+      "interface": "counter.zx.d.ts",
+      "interface_sha256": "984f116e3f6bf19511ce448d3efd207584cae70b873e9615e6fc043525fea9a3",
+      "kind": "library",
+      "sha256": "275601694b52bcaf0eb15f200afcf24bd45a15d5d045dd93f9b87bea957667f8",
+      "source": "counter.tsx"
+    }
+  },
+  "format": 1,
+  "name": "ziran/counter",
+  "toolchain": {
+    "commit": "729d38c37d32d2508a46aa01551d04629ce0c31f",
+    "compiler_sha256": "9e5a987985393a644c3b7581817c11b4aa3708e283c6c0fe6d95170ae169230a",
+    "repository": "ziran/tao",
+    "ziran_sha256": "840363c61122ea2f83415205eb6d8d645bb4adc4c9b4e738528b6a0136156308"
+  }
+}
