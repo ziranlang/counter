@@ -9,6 +9,6 @@
     }
   },
   "dependencies": {
-    "ziran/math": "latest"
+    "ziran/math": "510d60d88c1701a4f0bb7fcee0896e2846ea2ca7"
   }
 }
