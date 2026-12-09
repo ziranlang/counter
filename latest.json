@@ -1,8 +1,8 @@
 {
-  "commit": "388c9a7733a838933c1d5aa8fe1f32238f271bc7",
+  "commit": "4670f04b6fdad06356e68fff1ab2bb020e45f724",
   "dependencies": {
     "ziran/math": {
-      "commit": "c6c119d886c78586514743b47b37964dfdb14a42",
+      "commit": "510d60d88c1701a4f0bb7fcee0896e2846ea2ca7",
       "source": "sibling:math"
     }
   },
@@ -11,7 +11,7 @@
     "counter": {
       "api": {
         "entry": -1,
-        "functions": 20,
+        "functions": 7,
         "modules": [
           {
             "exports": [
@@ -85,17 +85,17 @@
       },
       "file": "counter.zx",
       "interface": "counter.zx.d.ts",
-      "interface_sha256": "984f116e3f6bf19511ce448d3efd207584cae70b873e9615e6fc043525fea9a3",
+      "interface_sha256": "7ab807bf66be312c056e2b2b9964743a42635037da1b34c57c6621aa28993969",
       "kind": "library",
-      "sha256": "275601694b52bcaf0eb15f200afcf24bd45a15d5d045dd93f9b87bea957667f8",
+      "sha256": "814795ce564ae075dabe5058a00b1cdd3f56844e8b44871bb5d4ec4e441b7890",
       "source": "counter.tsx"
     }
   },
   "format": 1,
   "name": "ziran/counter",
   "toolchain": {
-    "commit": "729d38c37d32d2508a46aa01551d04629ce0c31f",
-    "compiler_sha256": "9e5a987985393a644c3b7581817c11b4aa3708e283c6c0fe6d95170ae169230a",
+    "commit": "39b6b8b54309910287eb9a9ae21ae36cfbe7ecb0",
+    "compiler_sha256": "8807df313b44eb0c10745836a459ab4c3150498c7eb6cc76f0befff30ca21866",
     "repository": "ziran/tao",
     "ziran_sha256": "840363c61122ea2f83415205eb6d8d645bb4adc4c9b4e738528b6a0136156308"
   }
