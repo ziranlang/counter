@@ -9,7 +9,7 @@
     }
   },
   "dependencies": {
-    "ziran/math": "d1be25bc2749df1c4e61a8834a6f1b40604f8119"
+    "ziran/math": "99c7142f68dd6da5208a3db7a170ce76cf03f98b"
   },
   "hosts": {
     "native": "native.json"
