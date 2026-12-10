@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "ziran/counter",
-  "description": "Generic Tao counter module for portable ZX applications.",
+  "description": "A counter view that remembers its count.",
   "entries": {
     "counter": {
       "source": "counter.tsx",
