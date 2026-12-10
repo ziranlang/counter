@@ -1,5 +1,6 @@
-import { signal, readData, writeData } from "ziran";
-import { twice } from "../math/math";
+import { readData, writeData } from "ziran";
+import type { Element } from "ziran";
+import { native } from "ziran/host";
 
 export interface CounterProps {
   id: string;
@@ -7,19 +8,19 @@ export interface CounterProps {
   start?: number;
 }
 
-// The caller owns the label and storage scope. Each component instance keeps
-// its own signal and uses the same portable data API as other Tao components.
-export function Counter(props: CounterProps) {
-  const count = signal(readData(props.id, "count", props.start ?? 2));
+type ReadCount = (namespace: string, key: string, initial: number) => number;
+type WriteCount = (namespace: string, key: string, value: number) => void;
 
-  function double(): void {
-    count.value = twice(count.value);
-    writeData(props.id, "count", count.value);
-  }
+const counter: (
+  props: () => CounterProps,
+  read: ReadCount,
+  write: WriteCount
+) => Element = native("counter.view");
 
-  return (
-    <button id={props.id} onClick={double}>
-      {props.label}: {count.value}
-    </button>
+export function Counter(props: CounterProps): Element {
+  return counter(
+    () => props,
+    (namespace, key, initial) => readData(namespace, key, initial),
+    (namespace, key, value) => writeData(namespace, key, value)
   );
 }
