@@ -1,6 +1,6 @@
 import { readData, writeData } from "ziran";
 import type { Element } from "ziran";
-import { native } from "ziran/host";
+import { native } from "ziran";
 
 export interface CounterProps {
   id: string;
