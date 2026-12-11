@@ -1,5 +1,0 @@
-{
-  "register": "zx_counter_register",
-  "dependencies": ["math"],
-  "sources": ["native.c"]
-}
