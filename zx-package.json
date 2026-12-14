@@ -1,6 +1,7 @@
 {
   "format": 1,
   "name": "ziran/counter",
+  "license": "BSD-3-Clause",
   "description": "A counter view that remembers its count.",
   "entries": {
     "counter": {
@@ -10,5 +11,6 @@
   },
   "dependencies": {
     "ziran/ui": "eccaa0763599e775d473a6cc96423f9f023967f8"
-  }
+  },
+  "assets": ["LICENSE"]
 }
