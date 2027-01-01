@@ -10,7 +10,7 @@
     }
   },
   "dependencies": {
-    "ziran/ui": "81f32d4423032dd2b16c57ed09c8891dbcce675f"
+    "ziran/ui": "91d87ec5358e114fcf2a8a5020a41e8165d156c8"
   },
   "assets": [
     "LICENSE"
